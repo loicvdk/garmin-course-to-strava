@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Background tile -->
+  <rect width="128" height="128" rx="28" fill="#2d3a31"/>
+  <!-- Gravel road -->
+  <path d="M0 104 H128 V100 A28 28 0 0 1 100 128 H28 A28 28 0 0 1 0 100 Z" fill="#c9a66b"/>
+  <g fill="#8a6a3c">
+    <circle cx="18" cy="113" r="3"/>
+    <circle cx="44" cy="118" r="2.5"/>
+    <circle cx="66" cy="111" r="3"/>
+    <circle cx="86" cy="119" r="2.5"/>
+    <circle cx="110" cy="112" r="3"/>
+  </g>
+  <!-- Bike -->
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="34" cy="80" r="20"/>
+    <circle cx="94" cy="80" r="20"/>
+    <path d="M34 80 L58 80 L50 50 Z"/>
+    <path d="M58 80 L84 50 L50 50"/>
+    <path d="M84 50 L94 80"/>
+    <path d="M44 44 H56"/>
+  </g>
+  <!-- Drop bar -->
+  <path d="M80 42 H90 Q97 42 97 49 Q97 55 91 55" fill="none" stroke="#f26b1d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Knobby tyre accents -->
+  <g fill="#f26b1d">
+    <circle cx="34" cy="80" r="4"/>
+    <circle cx="94" cy="80" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; }
+  body {
+    width: 1280px; height: 640px; overflow: hidden;
+    font-family: -apple-system, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+    background: radial-gradient(120% 140% at 0% 0%, #3a4b3f 0%, #2d3a31 45%, #1f2822 100%);
+    color: #fff; position: relative;
+  }
+  .gravel {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 120px;
+    background: #c9a66b;
+    background-image:
+      radial-gradient(circle at 20px 30px, #8a6a3c 5px, transparent 6px),
+      radial-gradient(circle at 70px 80px, #8a6a3c 4px, transparent 5px),
+      radial-gradient(circle at 120px 45px, #a5824e 6px, transparent 7px),
+      radial-gradient(circle at 165px 95px, #8a6a3c 3px, transparent 4px);
+    background-size: 190px 120px;
+  }
+  .route {
+    position: absolute; left: 0; right: 0; bottom: 120px; height: 3px;
+    background: repeating-linear-gradient(90deg, #f26b1d 0 28px, transparent 28px 44px);
+    opacity: .9;
+  }
+  .wrap { position: absolute; left: 110px; top: 150px; display: flex; align-items: center; gap: 56px; }
+  .logo { width: 240px; height: 240px; border-radius: 52px; box-shadow: 0 30px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
+  h1 { margin: 0; font-size: 76px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
+  h1 .arrow { color: #f26b1d; }
+  p { margin: 22px 0 0; font-size: 30px; color: #d8e0d6; max-width: 760px; line-height: 1.3; }
+  .pills { margin-top: 30px; display: flex; gap: 12px; }
+  .pill { padding: 9px 18px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); font-size: 20px; font-weight: 600; color: #f1efe8; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="../../extension/icons/logo.svg" alt="">
+    <div>
+      <h1>Garmin Course <span class="arrow">→</span> Strava</h1>
+      <p>Turn any Garmin Connect course link into a GPX file and a Strava route, in one click.</p>
+      <div class="pills">
+        <span class="pill">Chrome extension</span>
+        <span class="pill">Free</span>
+        <span class="pill">Nothing leaves your browser</span>
+      </div>
+    </div>
+  </div>
+  <div class="route"></div>
+  <div class="gravel"></div>
+</body>
+</html>

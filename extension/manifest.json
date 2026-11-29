@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Garmin Course → Strava",
+  "version": "1.0.0",
+  "description": "Export a Garmin Connect course as GPX and import it into Strava.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://connect.garmin.com/*"
+      ],
+      "js": [
+        "garmin-hook.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://connect.garmin.com/*"
+      ],
+      "js": [
+        "garmin.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.strava.com/maps/*"
+      ],
+      "js": [
+        "strava.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

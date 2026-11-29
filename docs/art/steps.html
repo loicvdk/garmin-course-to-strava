@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; }
+  body {
+    width: 1600px; height: 560px; overflow: hidden; box-sizing: border-box; padding: 60px 70px;
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    background: #f5f1e8; color: #1f2822;
+    display: flex; align-items: stretch; gap: 26px;
+  }
+  .card {
+    flex: 1; background: #fff; border-radius: 26px; padding: 34px 34px 30px;
+    box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 18px 40px rgba(45,58,49,.12);
+    display: flex; flex-direction: column;
+  }
+  .num { width: 44px; height: 44px; border-radius: 50%; background: #2d3a31; color: #fff; font-weight: 800; font-size: 22px; display: grid; place-items: center; }
+  h2 { margin: 20px 0 8px; font-size: 30px; letter-spacing: -.5px; }
+  p { margin: 0; font-size: 20px; color: #5a6159; line-height: 1.4; }
+  .stage { margin-top: auto; height: 190px; border-radius: 16px; background: #eef0ea; position: relative; overflow: hidden; }
+  .arrow { align-self: center; font-size: 46px; color: #f26b1d; font-weight: 800; }
+
+  /* 1: browser with url */
+  .bar { position: absolute; left: 16px; right: 16px; top: 16px; height: 40px; border-radius: 20px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.12); font: 500 14px ui-monospace, Menlo, monospace; color: #444; display: flex; align-items: center; padding: 0 18px; white-space: nowrap; }
+  .bar b { color: #1f2822; }
+  .map { position: absolute; left: 16px; right: 16px; top: 70px; bottom: 16px; border-radius: 10px; background: #dfe6d8; }
+  .map svg { width: 100%; height: 100%; }
+
+  /* 2: buttons */
+  .btns { position: absolute; left: 0; right: 0; bottom: 40px; justify-content: center; display: flex; gap: 10px; }
+  .btn { padding: 12px 16px; border-radius: 8px; color: #fff; font-weight: 700; font-size: 16px; white-space: nowrap; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+  .grey { background: #555; }
+  .orange { background: #fc4c02; outline: 4px solid rgba(252,76,2,.25); }
+  .cursor { position: absolute; right: 60px; bottom: 18px; width: 26px; }
+
+  /* 3: import dialog */
+  .dlg { position: absolute; left: 50%; top: 18px; transform: translateX(-50%); width: 300px; background: #fff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 16px 18px; }
+  .dlg h3 { margin: 0 0 12px; font-size: 18px; }
+  .file { display: flex; align-items: center; gap: 10px; font-size: 15px; color: #333; background: #f3f5f1; border-radius: 8px; padding: 9px 12px; }
+  .file .ok { color: #2e9e5b; font-weight: 800; }
+  .imp { margin-top: 14px; text-align: right; }
+  .imp span { display: inline-block; background: #fc4c02; color: #fff; font-weight: 700; font-size: 15px; padding: 9px 14px; border-radius: 7px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="num">1</div>
+    <h2>Open the course</h2>
+    <p>Click the Garmin Connect link a friend sent you.</p>
+    <div class="stage">
+      <div class="bar">connect.garmin.com/…/<b>course/532421780</b></div>
+      <div class="map"><svg viewBox="0 0 300 100" preserveAspectRatio="none"><path d="M20 70 C 60 20, 90 85, 130 50 S 200 15, 230 55 S 270 80, 285 35" fill="none" stroke="#2d3a31" stroke-width="4" stroke-linecap="round"/></svg></div>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+  <div class="card">
+    <div class="num">2</div>
+    <h2>Click “Export to Strava”</h2>
+    <p>The GPX file is saved and Strava’s route builder opens.</p>
+    <div class="stage">
+      <div class="btns"><span class="btn grey">Download GPX</span><span class="btn orange">Export to Strava</span></div>
+      <svg class="cursor" viewBox="0 0 24 24"><path d="M3 2 L3 19 L8 14.5 L11.5 22 L14.5 20.7 L11 13.4 L18 13.4 Z" fill="#111" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+  <div class="arrow">→</div>
+  <div class="card">
+    <div class="num">3</div>
+    <h2>Import and save</h2>
+    <p>Click Strava’s Upload GPX icon. The file is already filled in.</p>
+    <div class="stage">
+      <div class="dlg">
+        <h3>Import GPX</h3>
+        <div class="file"><span class="ok">✓</span> 64km gravel – Hippo.gpx</div>
+        <div class="imp"><span>Import GPX</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
